@@ -1,0 +1,9 @@
+-e .
+ipykernel
+jupyter
+openai
+httpx
+python-dotenv
+together
+numpy
+pandas
