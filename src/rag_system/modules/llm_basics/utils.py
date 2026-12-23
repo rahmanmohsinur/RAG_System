@@ -5,7 +5,7 @@ from rag_system.core.settings import settings
 
 
 def generate_with_single_input(
-    prompt,
+    prompt: str,
     model=None,
     temperature=0.2,
     max_tokens=1024

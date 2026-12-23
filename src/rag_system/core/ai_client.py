@@ -19,7 +19,7 @@ def get_client() -> OpenAI:
 
 
 """
-This connection can be usedfrom any module or notebook:
+This connection can be used from any module or notebook:
 
 from rag_system.core.ai_client import get_client
 
