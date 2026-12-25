@@ -78,6 +78,7 @@ target/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+.ipynb_checkpoints/
 
 # IPython
 profile_default/
@@ -224,3 +225,13 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 ".venv312/" 
+
+
+# Downloaded models
+artifacts/models/
+
+# Generated embeddings
+artifacts/embeddings/
+
+# Logs
+logs/

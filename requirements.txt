@@ -1,9 +1,21 @@
--e .
-ipykernel
-jupyter
+
 openai
-httpx
 python-dotenv
+#httpx
+
 together
 numpy
 pandas
+python-dateutil
+scikit-learn
+sentence-transformers
+joblib
+
+
+
+jupyter
+ipykernel
+ipywidgets
+#-e .
+
+# python -m pip install -r requirements.txt
