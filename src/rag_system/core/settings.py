@@ -12,7 +12,36 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 class Settings:
 
-    # Together AI configuration
+    ##############################
+    # Gemini configuration       #
+    ##############################
+
+    # Default LLM provider
+    LLM_PROVIDER = os.getenv(
+        "LLM_PROVIDER",
+        "gemini"
+    )
+
+    # Google Gemini configuration
+    GEMINI_API_KEY = os.getenv(
+        "GEMINI_API_KEY"
+    )
+
+    GEMINI_BASE_URL = os.getenv(
+        "GEMINI_BASE_URL",
+        "https://generativelanguage.googleapis.com/v1beta/openai/"
+    )
+
+    GEMINI_MODEL = os.getenv(
+        "GEMINI_MODEL",
+        "gemini-3.5-flash-lite"
+    )
+
+
+    #############################
+    # Together AI configuration #
+    #############################
+
     TOGETHER_API_KEY = os.getenv("TOGETHER_API_KEY")
 
     TOGETHER_BASE_URL = os.getenv(
@@ -25,8 +54,10 @@ class Settings:
         "Qwen/Qwen3.5-9B"
     )
 
-
-    # Embedding model configuration
+    #################################
+    # Embedding model configuration #
+    #################################
+    
     EMBEDDING_MODEL = os.getenv(
         "EMBEDDING_MODEL",
         "BAAI/bge-base-en-v1.5"
