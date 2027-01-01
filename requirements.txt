@@ -6,6 +6,7 @@ python-dotenv
 together
 numpy
 pandas
+matplotlib
 python-dateutil
 scikit-learn
 sentence-transformers
